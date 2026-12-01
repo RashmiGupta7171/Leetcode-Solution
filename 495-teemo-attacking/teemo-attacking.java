@@ -1,4 +1,3 @@
-
 class Solution {
     public int findPoisonedDuration(int[] timeSeries, int duration) {
         int total = 0;
