@@ -1,5 +1,3 @@
-
-
 class Solution {
 
     int[][] rects;
@@ -23,7 +21,6 @@ class Solution {
             int x2 = rects[i][2];
             int y2 = rects[i][3];
 
-            // Calculate number of integer points
             int points = (x2 - x1 + 1) * (y2 - y1 + 1);
 
             total += points;
