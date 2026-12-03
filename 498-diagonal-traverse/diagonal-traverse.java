@@ -1,4 +1,3 @@
-
 class Solution {
     public int[] findDiagonalOrder(int[][] mat) {
         int m = mat.length;
@@ -12,7 +11,6 @@ class Solution {
             result[i] = mat[row][col];
 
             if ((row + col) % 2 == 0) {
-                // Moving upward-right
                 if (col == n - 1) {
                     row++;
                 } else if (row == 0) {
@@ -22,7 +20,6 @@ class Solution {
                     col++;
                 }
             } else {
-                // Moving downward-left
                 if (row == m - 1) {
                     col++;
                 } else if (col == 0) {
