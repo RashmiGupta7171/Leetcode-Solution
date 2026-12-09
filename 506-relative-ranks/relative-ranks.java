@@ -1,6 +1,3 @@
-
-import java.util.*;
-
 class Solution {
     public String[] findRelativeRanks(int[] score) {
         int n = score.length;
