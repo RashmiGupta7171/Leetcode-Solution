@@ -13,9 +13,6 @@
  *     }
  * }
  */
-
-import java.util.*;
-
 class Solution {
     Map<Integer, Integer> map = new HashMap<>();
     int maxCount = 0;
