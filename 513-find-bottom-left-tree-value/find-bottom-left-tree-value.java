@@ -24,13 +24,10 @@ class Solution {
             TreeNode node = queue.poll();
 
             result = node.val;
-
-            // Add right child first
             if (node.right != null) {
                 queue.offer(node.right);
             }
 
-            // Add left child second
             if (node.left != null) {
                 queue.offer(node.left);
             }
