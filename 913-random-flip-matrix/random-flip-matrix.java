@@ -16,17 +16,13 @@ class Solution {
 
     public int[] flip() {
 
-        // Pick a random index from remaining cells
         int r = random.nextInt(total);
         total--;
 
-        // Get mapped index if available
         int x = map.getOrDefault(r, r);
 
-        // Replace selected index with last available index
         map.put(r, map.getOrDefault(total, total));
 
-        // Convert 1D index into 2D coordinates
         return new int[]{x / n, x % n};
     }
 
