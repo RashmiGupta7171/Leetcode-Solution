@@ -1,4 +1,3 @@
-
 class Solution {
     public int findMinMoves(int[] machines) {
         int n = machines.length;
