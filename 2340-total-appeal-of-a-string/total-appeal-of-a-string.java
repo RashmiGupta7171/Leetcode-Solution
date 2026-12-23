@@ -1,4 +1,3 @@
-
 class Solution {
     public long appealSum(String s) {
         int n = s.length();
