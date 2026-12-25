@@ -1,6 +1,3 @@
-
-import java.util.*;
-
 class Solution {
     public String findLongestWord(String s, List<String> dictionary) {
 
@@ -22,7 +19,6 @@ class Solution {
         return result;
     }
 
-    // Check whether word is a subsequence of s
     private boolean isSubsequence(String word, String s) {
 
         int i = 0;
