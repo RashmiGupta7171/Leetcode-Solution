@@ -1,4 +1,3 @@
-
 class Solution {
     int[] prefixSum;
     int totalSum;
@@ -34,8 +33,6 @@ class Solution {
         return left;
     }
 }
-
-
 /**
  * Your Solution object will be instantiated and called as such:
  * Solution obj = new Solution(w);
